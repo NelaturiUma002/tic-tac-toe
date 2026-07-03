@@ -1,0 +1,11 @@
+C:\tic-tac-toe\backend\TicTacToe.core\bin\Debug\net8.0\TicTacToe.core.deps.json
+C:\tic-tac-toe\backend\TicTacToe.core\bin\Debug\net8.0\TicTacToe.core.dll
+C:\tic-tac-toe\backend\TicTacToe.core\bin\Debug\net8.0\TicTacToe.core.pdb
+C:\tic-tac-toe\backend\TicTacToe.core\obj\Debug\net8.0\TicTacToe.core.GeneratedMSBuildEditorConfig.editorconfig
+C:\tic-tac-toe\backend\TicTacToe.core\obj\Debug\net8.0\TicTacToe.core.AssemblyInfoInputs.cache
+C:\tic-tac-toe\backend\TicTacToe.core\obj\Debug\net8.0\TicTacToe.core.AssemblyInfo.cs
+C:\tic-tac-toe\backend\TicTacToe.core\obj\Debug\net8.0\TicTacToe.core.csproj.CoreCompileInputs.cache
+C:\tic-tac-toe\backend\TicTacToe.core\obj\Debug\net8.0\TicTacToe.core.dll
+C:\tic-tac-toe\backend\TicTacToe.core\obj\Debug\net8.0\refint\TicTacToe.core.dll
+C:\tic-tac-toe\backend\TicTacToe.core\obj\Debug\net8.0\TicTacToe.core.pdb
+C:\tic-tac-toe\backend\TicTacToe.core\obj\Debug\net8.0\ref\TicTacToe.core.dll
