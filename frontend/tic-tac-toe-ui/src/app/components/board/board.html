@@ -1,0 +1,23 @@
+<div class="board">
+
+  @for (row of [0,1,2]; track row) {
+
+    <div class="board-row">
+
+      @for (col of [0,1,2]; track col) {
+
+        <button
+          class="cell"
+          (click)="clickCell(row, col)">
+
+          {{ game.board[row][col] ?? '' }}
+
+        </button>
+
+      }
+
+    </div>
+
+  }
+
+</div>

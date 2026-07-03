@@ -1,0 +1,10 @@
+<h1>Tic Tac Toe</h1>
+
+@if (game) {
+
+  <app-board
+    [game]="game"
+    (cellClicked)="move($event.row, $event.column)">
+  </app-board>
+
+}
