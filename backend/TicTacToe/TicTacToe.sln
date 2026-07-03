@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicTacToe.api", "TicTacToe.api.csproj", "{C16D7E21-153C-4354-BD34-8F38A1E139EE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicTacToe.core", "..\TicTacToe.core\TicTacToe.core.csproj", "{F999A0E5-B562-4553-BFA3-E125EDFF22D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicTacToe.tests", "..\TicTacToe.tests\TicTacToe.tests.csproj", "{941528C5-D3C3-49B5-88F9-EA9816BB38FB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C16D7E21-153C-4354-BD34-8F38A1E139EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C16D7E21-153C-4354-BD34-8F38A1E139EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C16D7E21-153C-4354-BD34-8F38A1E139EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C16D7E21-153C-4354-BD34-8F38A1E139EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F999A0E5-B562-4553-BFA3-E125EDFF22D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F999A0E5-B562-4553-BFA3-E125EDFF22D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F999A0E5-B562-4553-BFA3-E125EDFF22D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F999A0E5-B562-4553-BFA3-E125EDFF22D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{941528C5-D3C3-49B5-88F9-EA9816BB38FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{941528C5-D3C3-49B5-88F9-EA9816BB38FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{941528C5-D3C3-49B5-88F9-EA9816BB38FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{941528C5-D3C3-49B5-88F9-EA9816BB38FB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6137CC90-1AF0-4F80-8DC7-DEE4B44ABA58}
+	EndGlobalSection
+EndGlobal
